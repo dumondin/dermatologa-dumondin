@@ -361,3 +361,15 @@ footer{background:#1C1E1C;color:rgba(247,243,236,.7);padding:70px 0 40px;font-si
   .hero.hero--no-photo .id{text-align:left;justify-content:center}
   .hero.hero--no-photo .hero-strip .wrap{padding-bottom:22px}
 }
+/* Monograma VD del encabezado */
+.nav .brand-with-logo{flex-direction:row;align-items:center;gap:10px;min-width:0}
+.nav .brand-logo{width:62px;height:68px;flex:0 0 62px;object-fit:contain}
+.nav .brand-copy{display:flex;flex-direction:column;min-width:0}
+.nav .brand-copy b{display:block}
+.nav .burger{flex-shrink:0}
+@media(max-width:860px){
+  .nav .wrap{gap:12px}
+  .nav .brand-logo{width:51px;height:56px;flex-basis:51px}
+  .nav .brand-copy b{font-size:clamp(17px,4.8vw,22px);line-height:1.13}
+  .nav .brand-copy span{font-size:9px;letter-spacing:.11em}
+}
