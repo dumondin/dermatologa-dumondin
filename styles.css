@@ -197,6 +197,10 @@ section{position:relative}
 .t-f .ic{margin:0;background:#fff}
 .t-f h3{margin:0}
 .t-f .txt{flex:1;display:grid;grid-template-columns:auto 1fr;gap:6px 40px;align-items:baseline}
+.t-neonatal{background:var(--sage-mist)}
+.t-neonatal .ic{flex:none}
+.t-neonatal .txt{min-width:0;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media(max-width:860px){.t-neonatal .txt{grid-template-columns:1fr}}
 .note{margin-top:28px;font-size:14px;color:var(--warm);display:flex;gap:10px;align-items:flex-start;max-width:80ch}
 .note svg{flex:none;width:18px;height:18px;margin-top:3px;color:var(--sage-deep)}
 
