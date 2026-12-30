@@ -140,6 +140,13 @@ section{position:relative}
 .sign{font-family:var(--serif);font-style:italic;font-size:30px;color:var(--graphite);margin-top:30px}
 .sign small{display:block;font-family:var(--mono);font-style:normal;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--warm);margin-top:6px}
 .update{margin-top:56px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);padding:32px 34px}
+.about .clinic-wa{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:0}
+.about .clinic-wa a{display:flex;align-items:center;gap:14px;padding:18px 24px;border-radius:18px;background:var(--sage-deep);color:var(--ivory);transition:background .3s,transform .3s;min-width:0}
+.about .clinic-wa a:hover{background:var(--sage-ink);transform:translateY(-2px)}
+.about .clinic-wa svg{width:26px;height:26px;flex:none}
+.about .clinic-wa b{display:block;font-size:16px;font-weight:600;line-height:1.35}
+.about .clinic-wa small{display:block;margin-top:3px;font-size:14px;color:var(--ivory);line-height:1.4}
+@media(max-width:680px){.about .clinic-wa{grid-template-columns:1fr}.about .clinic-wa a{padding:16px 18px}}
 .about .cv,.about .cv-recent{grid-column:1/-1;margin-top:0;padding:clamp(22px,4vw,44px)}
 .about .cv h3{font-size:clamp(26px,3vw,36px);margin-bottom:24px}
 .about .cv li{padding-bottom:22px;overflow-wrap:break-word}
