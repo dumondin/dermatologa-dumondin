@@ -324,13 +324,6 @@ footer{background:#1C1E1C;color:rgba(247,243,236,.7);padding:70px 0 40px;font-si
 .f-legal p{max-width:70ch}
 
 /* floating WA */
-.fab{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;align-items:center;gap:10px;background:var(--sage-deep);color:var(--ivory);border-radius:999px;padding:14px;box-shadow:0 18px 40px -14px rgba(63,76,58,.7);transition:padding .5s var(--ease),transform .5s var(--ease),opacity .5s;transform:translateY(120px);opacity:0}
-.fab.show{transform:none;opacity:1}
-.fab svg{width:26px;height:26px;flex:none}
-.fab span{max-width:0;overflow:hidden;white-space:nowrap;font-weight:500;font-size:14.5px;transition:max-width .6s var(--ease)}
-.fab:hover span{max-width:200px;padding-right:6px}
-.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--sage);animation:pulse 2.8s var(--ease) infinite;pointer-events:none}
-@keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.35);opacity:0}}
 
 /* responsive */
 @media (max-width:1080px){
@@ -365,7 +358,6 @@ footer{background:#1C1E1C;color:rgba(247,243,236,.7);padding:70px 0 40px;font-si
   .clist li{grid-template-columns:1fr;gap:4px}
   .f-top{grid-template-columns:1fr}
   .espacio .stage{min-height:640px}
-  .fab{right:16px;bottom:16px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
