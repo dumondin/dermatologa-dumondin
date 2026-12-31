@@ -732,6 +732,19 @@
   </div>
 </footer>
 
+<aside class="vd-help" id="vd-help" aria-label="Secretaria virtual">
+  <div class="vd-help-panel" id="vd-help-panel" hidden>
+    <div class="vd-help-panel-head"><h2>Secretaria virtual</h2><button type="button" class="vd-help-close" id="vd-help-close" aria-label="Cerrar">×</button></div>
+    <p>¡Hola! Próximamente podrás consultar por este medio. Por ahora, podés comunicarte con los consultorios.</p>
+    <a class="vd-help-contact" href="#contacto" id="vd-help-contact">Ver contactos</a>
+  </div>
+  <button type="button" class="vd-help-trigger" id="vd-help-trigger" aria-expanded="false" aria-controls="vd-help-panel">
+    <span class="vd-help-label">¿Necesitás ayuda?</span>
+    <span class="vd-help-avatar"><img src="https://app.aonitek.com/objects/quick-uploads/2257/631f5c73dc2f7da8.png" alt="" width="82" height="82" decoding="async"></span>
+  </button>
+</aside>
+
+
 
 <script>
 (function(){
@@ -771,6 +784,17 @@
   });
 
 
+})();
+</script>
+
+<script>
+(function(){
+  var trigger=document.getElementById('vd-help-trigger'),panel=document.getElementById('vd-help-panel'),close=document.getElementById('vd-help-close'),contact=document.getElementById('vd-help-contact');
+  function setOpen(open,focus){panel.hidden=!open;trigger.setAttribute('aria-expanded',String(open));if(focus)(open?close:trigger).focus();}
+  trigger.addEventListener('click',function(){setOpen(panel.hidden,true);});
+  close.addEventListener('click',function(){setOpen(false,true);});
+  contact.addEventListener('click',function(){setOpen(false,false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!panel.hidden)setOpen(false,true);});
 })();
 </script>
 </body>
