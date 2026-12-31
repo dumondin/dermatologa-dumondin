@@ -299,6 +299,15 @@ section{position:relative}
 .clinic-maps{display:grid;gap:28px;min-width:0}
 .clinic-maps .map{aspect-ratio:16/10;min-height:230px}
 .clinic-maps .map-link{margin-top:12px}
+.clinic-maps{gap:12px}
+.clinic-maps .clinic-map-unified{aspect-ratio:auto;height:clamp(380px,40vw,520px);isolation:isolate;background:#e1e6d9;color:#263026}
+.clinic-map-links{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.clinic-map-links .map-link{margin:0;padding:12px 0;align-items:flex-start}
+.clinic-map-links .map-link svg{flex:none;margin-top:3px}
+.clinic-map-links b,.clinic-map-links small{display:block}
+.clinic-map-links small{font-size:13px;opacity:.8}
+@media(max-width:480px){.clinic-map-links{grid-template-columns:1fr 1fr;gap:10px}.clinic-map-links b{font-size:14px}.clinic-maps .clinic-map-unified{height:400px}}
+
 
 /* FOOTER */
 footer{background:#1C1E1C;color:rgba(247,243,236,.7);padding:70px 0 40px;font-size:15px}
