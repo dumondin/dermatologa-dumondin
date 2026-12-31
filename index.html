@@ -734,7 +734,6 @@
   </div>
 </footer>
 
-<a class="fab" id="fab" data-wa href="#" aria-label="Solicitar turno por WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg><span>Pedir turno</span></a>
 
 <script>
 (function(){
@@ -742,13 +741,12 @@
   document.querySelectorAll('[data-wa]').forEach(function(a){a.href=WA;a.target="_blank";a.rel="noopener";});
   document.getElementById('yr').textContent=new Date().getFullYear();
 
-  // header + fab
-  var nav=document.getElementById('nav'),fab=document.getElementById('fab'),bg=document.getElementById('parallax');
+  // header
+  var nav=document.getElementById('nav'),bg=document.getElementById('parallax');
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   function onScroll(){
     var y=scrollY;
     nav.classList.toggle('scrolled',y>40);
-    fab.classList.toggle('show',y>innerHeight*.6);
     if(bg&&!reduce){var r=bg.parentNode.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight){bg.style.transform='translate3d(0,'+((r.top+r.height/2-innerHeight/2)*-0.08)+'px,0)';}}
   }
   addEventListener('scroll',onScroll,{passive:true});onScroll();
