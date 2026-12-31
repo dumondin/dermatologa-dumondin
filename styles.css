@@ -188,9 +188,6 @@ section{position:relative}
 .t-acne .chips span{font-size:13.5px;padding:8px 14px;border:1px solid rgba(247,243,236,.22);border-radius:999px;color:rgba(247,243,236,.85)}
 .t-acne .badge{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;background:var(--lav);color:var(--graphite);padding:7px 12px;border-radius:999px}
 .t-acne .glow{position:absolute;right:-120px;bottom:-140px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(201,193,220,.35),transparent 65%);pointer-events:none}
-.t-acne .wa{margin-top:32px;align-self:flex-start;display:flex;flex-wrap:wrap;gap:10px}
-.t-acne .wa .btn{background:var(--ivory);color:var(--graphite)}
-.t-acne .wa .btn:hover{background:var(--lav-mist)}
 .t-a{grid-column:span 5}.t-b{grid-column:span 5}
 .t-c{grid-column:span 4}.t-d{grid-column:span 4}.t-e{grid-column:span 4}
 .t-f{grid-column:span 12;min-height:auto;flex-direction:row;align-items:center;gap:30px;background:var(--lav-mist);border-color:transparent}
